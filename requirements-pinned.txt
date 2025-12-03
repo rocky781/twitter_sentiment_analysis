@@ -1,0 +1,11 @@
+# Pinned Requirements
+
+# These versions are known to work together
+
+tweepy==4.14.0
+pandas==2.0.3
+numpy==1.24.3
+matplotlib==3.7.2
+seaborn==0.12.2
+textblob==0.17.1
+wordcloud==1.9.3
